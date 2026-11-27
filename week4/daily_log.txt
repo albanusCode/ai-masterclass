@@ -1,0 +1,7 @@
+Monday: 9200
+Tuesday: 7500
+Wednesday: 10500
+Thursday: 8800
+Friday: 6900
+Saturday: 11000
+Sunday: 9600
